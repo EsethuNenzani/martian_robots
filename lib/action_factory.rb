@@ -15,9 +15,4 @@ class ActionFactory
 
     action
   end
-
-  # Register a new action dynamically
-  def self.register_action(letter, lambda_action)
-    ACTIONS[letter] = lambda_action
-  end
 end

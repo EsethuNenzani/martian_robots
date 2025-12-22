@@ -30,27 +30,4 @@ RSpec.describe ActionFactory do
       expect { ActionFactory.get_action('X') }.to raise_error(ArgumentError, /Unknown instruction/)
     end
   end
-
-  # describe '.register_action' do
-  #   it 'allows registering new lambda actions' do
-  #     backward_action = lambda { |robot|
-  #       dx, dy = robot.geo_direction.delta
-  #       new_x = robot.x - dx
-  #       new_y = robot.y - dy
-  #       if robot.grid.valid_position?(new_x, new_y)
-  #         robot.x = new_x
-  #         robot.y = new_y
-  #       end
-  #     }
-
-  #     ActionFactory.register_action('B', backward_action)
-
-  #     robot = Robot.new(2, 2, GeoDirection.new(:E), surface)
-  #     action = ActionFactory.get_action('B')
-  #     action.call(robot)
-
-  #     expect(robot.x).to eq(1)
-  #     expect(robot.y).to eq(2)
-  #   end
-  # end
 end
