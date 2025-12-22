@@ -1,24 +1,31 @@
-# README
+# Martian Robots
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+This application simulates robots moving on a Martian grid. Each robot follows a sequence of instructions and may become **LOST** if it moves off the grid.
 
-Things you may want to cover:
+---
 
-* Ruby version
+## Usage
 
-* System dependencies
+The program is designed to be run via the Rails console.
 
-* Configuration
+### Start the Rails console
 
-* Database creation
+1. Type in your input in the console like this:
+```
+input = <<~INPUT
+  5 3
+  1 1 E
+  RFRFRFRF
+  3 2 N
+  FFFF
+INPUT
+```
 
-* Database initialization
+2. and then call the main class with your input to print out the output like so:
 
-* How to run the test suite
+```
+output = MartianRobotRunner.run_robot(input)
+puts output
+``` 
 
-* Services (job queues, cache servers, search engines, etc.)
 
-* Deployment instructions
-
-* ...
