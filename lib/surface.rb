@@ -8,9 +8,7 @@ class Surface
   end
 
   def position_is_valid?(x, y)
-    x_is_valid = (x >= 0 && x <= max_x)
-    y_is_valid = (y >= 0 && y <= max_y)
-    x_is_valid && y_is_valid
+     x >= 0 && x <= max_x && y >= 0 && y <= max_y
   end
 
   def has_scent?(x, y)
@@ -18,9 +16,6 @@ class Surface
   end
 
   def add_scent(x, y)
-    position = [ x, y ]
-    unless has_scent?(x, y)
-      @scents << position
-    end
+  @scents << [ x, y ] unless has_scent?(x, y)
   end
 end
